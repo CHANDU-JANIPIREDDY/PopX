@@ -1,0 +1,335 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f7f8f9;
+}
+
+.app-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background-color: #f7f8f9;
+}
+
+.mobile-container {
+  width: 375px;
+  height: 100vh;
+  background-color: #ffffff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-container .account-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.page {
+  padding: 20px;
+}
+
+/* Welcome Page */
+.welcome-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+  padding: 0 24px 40px 24px;
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  text-align: left;
+}
+
+.welcome-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1D2226;
+  margin-bottom: 8px;
+}
+
+.welcome-description {
+  font-size: 14px;
+  color: #6C757D;
+  line-height: 20px;
+  margin-bottom: 32px;
+}
+
+.btn {
+  height: 46px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-create-account {
+  background: linear-gradient(90deg, #6C25FF 0%, #7F39FB 100%);
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.btn-already-registered {
+  background-color: #E5D9FF;
+  color: #1D2226;
+}
+
+/* Login Page */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 40px 24px;
+}
+
+.login-content {
+  width: 100%;
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #1D2226;
+  margin-bottom: 8px;
+}
+
+.login-description {
+  font-size: 14px;
+  color: #6C757D;
+  line-height: 20px;
+  margin-bottom: 32px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background: #ffffff;
+  padding: 0 4px;
+  font-size: 12px;
+  color: #6C25FF;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  height: 46px;
+  border: 1px solid #E0E0E0;
+  border-radius: 6px;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-group input::placeholder {
+  color: #A0A0A0;
+}
+
+.btn-login {
+  width: 100%;
+  height: 46px;
+  border-radius: 8px;
+  background-color: #CBCBCB;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+/* Register Page */
+.register-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 40px 24px;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #1D2226;
+  margin-bottom: 24px;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.required {
+  color: #DD4A3D;
+  font-size: 12px;
+}
+
+.agency-question {
+  margin-bottom: 20px;
+}
+
+.agency-question p {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #6C25FF;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom {
+  background: #ffffff;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #6C25FF;
+  border-radius: 50%;
+}
+
+.radio-label {
+  font-size: 14px;
+}
+
+.btn-create-account-register {
+  width: 100%;
+  height: 46px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6C25FF 0%, #7F39FB 100%);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  margin-top: auto;
+  cursor: pointer;
+}
+
+/* Account Page */
+.account-page {
+  height: 100%;
+  background: #ffffff;
+}
+
+.account-header {
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1D2226;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.account-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: #ffffff;
+}
+
+.profile-image-wrapper {
+  position: relative;
+}
+
+.profile-image-wrapper img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  background: #6C25FF;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+}
+
+.profile-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.profile-info p {
+  font-size: 14px;
+  color: #6C757D;
+}
+
+.profile-description {
+  padding: 24px;
+  font-size: 14px;
+  color: #1D2226;
+  line-height: 20px;
+  border-bottom: 1px solid #E0E0E0;
+}
